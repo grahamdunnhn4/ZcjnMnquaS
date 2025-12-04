@@ -1,0 +1,14 @@
+import random
+
+def generate_random_sentence():
+    subjects = ["I", "You", "He", "She", "We", "They"]
+    verbs = ["run", "jump", "sing", "dance", "swim"]
+    adverbs = ["quickly", "slowly", "loudly", "softly", "happily"]
+    objects = ["to the park", "to the beach", "in the rain", "under the sun", "with my friends"]
+
+    sentence = random.choice(subjects) + " " + random.choice(verbs) + " " + random.choice(adverbs) + " " + random.choice(objects) + "."
+
+    return sentence
+
+for _ in range(10):
+    print(generate_random_sentence())
